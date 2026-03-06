@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEEP PROJECT | Streetwear Premium Paraguay</title>
+    <meta name="description"
+        content="DEEP PROJECT — Moda urbana y minimalismo. Streetwear premium pensado para destacar. Envíos a todo Paraguay.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Oswald:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-logo">
+            <img src="logo.jpg" alt="DEEP PROJECT" class="preloader-logo-img">
+        </div>
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- Grain Overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-wrapper">
+            <a href="#inicio" class="nav-brand">
+                <img src="logo.jpg" alt="DEEP PROJECT" class="nav-logo">
+            </a>
+            <div class="nav-links desktop-only">
+                <a href="#coleccion" class="nav-item">COLECCIÓN</a>
+                <a href="#esencia" class="nav-item">LA MARCA</a>
+                <a href="#tienda" class="nav-item">TIENDA</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://wa.me/595984828027" target="_blank" class="nav-btn" aria-label="Comprar por WhatsApp">
+                    <span>WHATSAPP</span>
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <button class="carrito-btn" id="carrito-btn" aria-label="Ver carrito">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="carrito-badge" id="carrito-badge">0</span>
+                </button>
+                <button class="menu-btn mobile-only" id="menu-btn" aria-label="Abrir menú">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menú Móvil -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-links">
+            <a href="#inicio" class="mobile-item">INICIO</a>
+            <a href="#coleccion" class="mobile-item">COLECCIÓN</a>
+            <a href="#esencia" class="mobile-item">LA MARCA</a>
+            <a href="#tienda" class="mobile-item">TIENDA</a>
+            <a href="https://wa.me/595984828027" target="_blank" class="mobile-item wa-link">WHATSAPP <i
+                    class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- Overlay oscuro del carrito -->
+    <div class="carrito-overlay" id="carrito-overlay"></div>
+
+    <!-- Panel del Carrito -->
+    <aside class="carrito-panel" id="carrito-panel">
+        <div class="carrito-header">
+            <h3 class="carrito-titulo">MI CARRITO</h3>
+            <button class="carrito-cerrar" id="carrito-cerrar" aria-label="Cerrar carrito">&#x2715;</button>
+        </div>
+        <div class="carrito-items" id="carrito-items">
+            <div class="carrito-vacio" id="carrito-vacio">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Tu carrito está vacío</p>
+                <span>Agregá prendas desde la colección</span>
+            </div>
+        </div>
+        <div class="carrito-footer" id="carrito-footer">
+            <div class="carrito-total-row">
+                <span>TOTAL ESTIMADO</span>
+                <strong id="carrito-total-monto">Gs. 0</strong>
+            </div>
+            <p class="carrito-aviso">* Precios orientativos. El vendedor confirmará el total final.</p>
+            <button class="btn-enviar-wa" id="btn-enviar-wa">
+                <i class="fab fa-whatsapp"></i>
+                ENVIAR PEDIDO POR WHATSAPP
+            </button>
+        </div>
+    </aside>
+
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-image-wrapper">
+            <img src="catalogo/Screenshot 2026-03-06 165114.png" alt="DEEP PROJECT Colección" class="hero-img"
+                id="hero-parallax">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-titles">
+                <h1 class="hero-heading reveal-up">DEEP</h1>
+                <h1 class="hero-heading outline reveal-up delay-1">PROJECT</h1>
+            </div>
+            <div class="hero-bottom reveal-fade delay-2">
+                <p class="hero-subtext">STREETWEAR MINIMALISTA PARA DESTACAR / COL. 2026</p>
+                <a href="#coleccion" class="hero-explore">
+                    VER COLECCIÓN
+                    <span class="arrow-circle">↓</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- La Esencia / La Marca -->
+    <section id="esencia" class="esencia seccion">
+        <div class="contenedor">
+            <div class="esencia-grid">
+                <div class="esencia-texto reveal-up">
+                    <p class="etiqueta-seccion">LA MARCA</p>
+                    <h2 class="titulo-seccion">Estilo sin compromisos.</h2>
+                    <p class="parrafo-seccion">
+                        Somos una marca de moda urbana creada en Paraguay para quienes buscan destacar a través del
+                        minimalismo, la calidad extrema y una identidad propia. Cada prenda fue pensada con cuidado
+                        para acompañarte en el día a día con estilo.
+                    </p>
+                    <div class="esencia-stats">
+                        <div class="stat">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Calidad garantizada</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">PY</span>
+                            <span class="stat-label">Envíos a todo el país</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">24h</span>
+                            <span class="stat-label">Respuesta rápida</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/595984828027?text=Hola,%20quiero%20conocer%20más%20sobre%20Deep%20Project"
+                        target="_blank" class="btn-primario">
+                        HABLAR CON NOSOTROS <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="esencia-imagen reveal-scale">
+                    <img src="catalogo/Screenshot 2026-03-06 165120.png" alt="DEEP PROJECT estilo" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colección Completa -->
+    <section id="coleccion" class="coleccion seccion">
+        <div class="contenedor">
+            <div class="coleccion-header reveal-up">
+                <p class="etiqueta-seccion">COLECCIÓN 2026</p>
+                <h2 class="titulo-seccion">El Archivo.</h2>
+            </div>
+            <!-- La grilla se inyecta via JavaScript -->
+            <div class="archivo-grid" id="archivo-grid"></div>
+            <div class="coleccion-pie reveal-fade">
+                <p>¿No encontrás tu talla o tenés alguna consulta?</p>
+                <a href="https://wa.me/595984828027?text=Hola,%20quiero%20consultar%20sobre%20tallas%20disponibles"
+                    target="_blank" class="btn-outline">
+                    CONSULTAR POR WHATSAPP <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook -->
+    <section class="lookbook seccion seccion-oscura">
+        <div class="contenedor">
+            <div class="lookbook-header reveal-up">
+                <p class="etiqueta-seccion">EDITORIAL / LOOKBOOK</p>
+                <h2 class="titulo-seccion">La Colección en Acción.</h2>
+            </div>
+            <div class="lookbook-grid">
+                <div class="lookbook-item item-grande reveal-scale">
+                    <img src="catalogo/Screenshot 2026-03-06 165241.png" alt="Lookbook 1" loading="lazy">
+                </div>
+                <div class="lookbook-item item-chico reveal-scale delay-1">
+                    <img src="catalogo/Screenshot 2026-03-06 165230.png" alt="Lookbook 2" loading="lazy">
+                </div>
+                <div class="lookbook-item item-chico reveal-scale delay-2">
+                    <img src="catalogo/Screenshot 2026-03-06 165222.png" alt="Lookbook 3" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp CTA -->
+    <section class="cta-whatsapp">
+        <div class="contenedor">
+            <div class="cta-wrapper reveal-up">
+                <h2 class="cta-titulo">Comprá fácil y rápido.</h2>
+                <p class="cta-sub">Asesoramiento personalizado para encontrar tu estilo ideal.</p>
+                <a href="https://wa.me/595984828027" target="_blank" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    COMPRAR POR WHATSAPP
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="beneficios seccion seccion-oscura">
+        <div class="contenedor">
+            <div class="beneficios-grid">
+                <div class="beneficio reveal-up">
+                    <i class="fas fa-truck beneficio-icono"></i>
+                    <h4>Envíos a todo Paraguay</h4>
+                    <p>Te llevamos la ropa hasta tu puerta, a cualquier punto del país.</p>
+                </div>
+                <div class="beneficio reveal-up delay-1">
+                    <i class="fas fa-user-tie beneficio-icono"></i>
+                    <h4>Atención personalizada</h4>
+                    <p>Te ayudamos a elegir el modelo y la talla perfecta para vos.</p>
+                </div>
+                <div class="beneficio reveal-up delay-2">
+                    <i class="fas fa-star beneficio-icono"></i>
+                    <h4>Calidad premium</h4>
+                    <p>Materiales seleccionados a mano para garantizar durabilidad y estilo.</p>
+                </div>
+                <div class="beneficio reveal-up delay-3">
+                    <i class="fas fa-shield-alt beneficio-icono"></i>
+                    <h4>Compra segura</h4>
+                    <p>Proceso de compra transparente y garantía en cada entrega.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tienda / Ubicación -->
+    <section id="tienda" class="tienda seccion">
+        <div class="contenedor">
+            <div class="tienda-grid">
+                <div class="tienda-info reveal-up">
+                    <p class="etiqueta-seccion">SHOWROOM</p>
+                    <h2 class="titulo-seccion">Visitanos.</h2>
+                    <div class="tienda-datos">
+                        <div class="dato">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Las Palmas, Lambaré</p>
+                                <p>Paraguay</p>
+                            </div>
+                        </div>
+                        <div class="dato">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Horarios</strong>
+                                <p>Lunes a Viernes: 09:00 – 18:00</p>
+                                <p>Sábados: 09:00 – 13:00</p>
+                            </div>
+                        </div>
+                        <div class="dato">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <strong>Instagram</strong>
+                                <p>@deepproject.py</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/595984828027" target="_blank" class="btn-primario" style="margin-top:2.5rem">
+                        COORDINAR VISITA <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="tienda-mapa reveal-scale">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115291.56470356784!2d-57.6974737229785!3d-25.358249673523583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x945dae65da6d0bd3%3A0x6bbaea359c16d8bd!2sLambare%2C%20Paraguay!5e0!3m2!1ses!2spy!4v1700000000000!5m2!1ses!2spy"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Ubicación DEEP PROJECT - Lambaré, Paraguay">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="footer-top">
+                <a href="#inicio" class="footer-brand">
+                    <img src="logo.jpg" alt="DEEP PROJECT" class="footer-logo">
+                </a>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/595984828027" target="_blank" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-medio">
+                <div class="footer-col">
+                    <h5>NAVEGACIÓN</h5>
+                    <a href="#coleccion">Colección</a>
+                    <a href="#esencia">La Marca</a>
+                    <a href="#tienda">Tienda</a>
+                </div>
+                <div class="footer-col">
+                    <h5>CONTACTO</h5>
+                    <p>Las Palmas, Lambaré</p>
+                    <p>Paraguay</p>
+                    <a href="https://wa.me/595984828027" target="_blank">+595 999 999 999</a>
+                </div>
+                <div class="footer-col">
+                    <h5>HORARIOS</h5>
+                    <p>Lunes – Viernes</p>
+                    <p>09:00 – 18:00</p>
+                    <p>Sábados: 09:00 – 13:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 DEEP PROJECT. Todos los derechos reservados.</p>
+                <p>Hecho en Paraguay 🇵🇾</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/595984828027" class="wa-flotante" target="_blank" aria-label="Comprar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
